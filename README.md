@@ -1,4 +1,4 @@
-# Quantum Systems & Decoherence Modeling
+# Quantum Systems & Decoherence Modelling
 
 **Author:** Gurmehar Bains  
 **Background:** BEng (Hons) Mechanical Engineering, London South Bank University (LSBU)  
